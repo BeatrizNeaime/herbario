@@ -1,0 +1,158 @@
+[
+  {
+    "category": "Limpeza e Descarrego",
+    "title": "Benzimento com Ramo de Arruda e Guiné",
+    "purpose": "Limpeza energética rápida e eficaz contra mau-olhado, quebranto, inveja e mal-estar súbito.",
+    "herbs": [
+      "Arruda",
+      "Guiné"
+    ],
+    "preparation": "Antes de colher os ramos, aproxime-se das plantas com respeito. Peça licença à natureza e à planta para usar sua força curativa. Colha um ramo de cada, de preferência com as mãos.",
+    "prayers": [
+      {
+        "name": "Catolicismo Popular",
+        "prayer": "Mal do ar, mal do mar, mal do fogo, mal da lua, mal das estrelas, mal do ponto do meio-dia, mal do ponto da meia-noite. Se tiveres com quebranto, mau-olhado, feitiçaria e bruxaria, em nome de Deus e da Virgem Maria, seja levado para as ondas do mar sagrado, onde não canta o galo nem a galinha e nem tem criancinha chorando e nem cristão batizado."
+      },
+      {
+        "name": "Sincrética",
+        "prayer": "Com dois eu lhe pus, com três eu lhe tiro. Em nome de Deus Pai, Deus Filho, Deus Espírito Santo. Amém."
+      },
+      {
+        "name": "Laica",
+        "prayer": "Com a força destas ervas, eu corto e desfaço todo laço energético negativo, toda influência de inveja e mau-olhado que esteja em seu campo. Que toda energia que não te pertence seja agora devolvida à terra para ser transmutada."
+      }
+    ],
+    "gesture": "Com os ramos unidos como uma pequena vassoura, faça o sinal da cruz sobre a pessoa, começando pela cabeça, depois o peito, os ombros, e descendo pelos braços e pernas até os pés, como uma varredura energética.",
+    "closure": "Ao final da reza, vire-se de costas para a porta da rua e jogue os ramos para trás, por cima do ombro, sem olhar. Alternativamente, descarte em água corrente ou devolva à natureza."
+  },
+  {
+    "category": "Limpeza e Descarrego",
+    "title": "Banho de Descarrego",
+    "purpose": "Limpeza energética profunda para remover cargas negativas acumuladas, estresse, cansaço espiritual e influências de ambientes pesados.",
+    "herbs": [
+      "Aroeira",
+      "Sal grosso"
+    ],
+    "preparation": "Ferva cerca de 2 litros de água. Ao levantar fervura, desligue o fogo e adicione um punhado generoso de folhas ou cascas de aroeira. Abafe por 15 minutos, coe e dissolva cerca de 3 colheres de sopa de sal grosso.",
+    "prayers": [
+      {
+        "name": "Umbandista",
+        "prayer": "Okê Arô, meu pai Oxóssi! Peço sua licença e sua força. Que o axé desta erva sagrada, a aroeira, limpe meu corpo e meu espírito de todas as impurezas."
+      },
+      {
+        "name": "Laica",
+        "prayer": "Que a força ancestral da aroeira e o poder purificador do sal limpem meu campo energético de toda negatividade."
+      }
+    ],
+    "gesture": "Após o banho de higiene, despeje a mistura do pescoço para baixo, cobrindo frente e costas do corpo, visualizando as energias densas escorrendo.",
+    "closure": "Não se enxágue. Vista roupas claras e evite ambientes agitados pelo resto do dia."
+  },
+  {
+    "category": "Proteção e Fortalecimento",
+    "title": "Defumação de Proteção",
+    "purpose": "Purificar ambientes, criar um escudo de proteção energética e atrair boas vibrações.",
+    "herbs": [
+      "Alecrim"
+    ],
+    "preparation": "Acenda um carvão vegetal em recipiente seguro. Quando estiver em brasa, coloque ramos secos de alecrim sobre ele.",
+    "prayers": [
+      {
+        "name": "Tradicional",
+        "prayer": "Alecrim que foste nado sem seres semeado, mostra tua virtude que Deus te tem dado. Corre com a inveja, com o quebranto e com todos os espíritos malignos."
+      }
+    ],
+    "gesture": "Caminhe com o defumador pelos cômodos da casa, começando pelos fundos em direção à porta da frente.",
+    "closure": "Deixe o carvão se apagar próximo à porta. Descarte as cinzas frias na natureza."
+  },
+  {
+    "category": "Proteção e Fortalecimento",
+    "title": "Ritual de Proteção",
+    "purpose": "Criar um ponto focal de proteção permanente na entrada de um ambiente.",
+    "herbs": [
+      "Espada-de-São-Jorge"
+    ],
+    "preparation": "Limpe energeticamente a planta borrifando água com alfazema ou água com uma pitada de sal grosso.",
+    "prayers": [
+      {
+        "name": "Católica",
+        "prayer": "Ó glorioso São Jorge, protegei minha casa e minha família. Que esta planta seja um escudo contra todo o mal."
+      },
+      {
+        "name": "Umbandista",
+        "prayer": "Ogunhê, meu pai! Patakori Ogum! Que sua espada corte todas as demandas e maldades direcionadas a este lar."
+      }
+    ],
+    "gesture": "Posicione o vaso ao lado da porta de entrada, preferencialmente do lado de fora.",
+    "closure": "A proteção é mantida com o cuidado contínuo da planta."
+  },
+  {
+    "category": "Saúde e Equilíbrio",
+    "title": "Benzimento para Acalmar Crianças",
+    "purpose": "Acalmar crianças agitadas, com sono perturbado ou após sustos.",
+    "herbs": [
+      "Hortelã"
+    ],
+    "preparation": "Colha um ramo fresco de hortelã e lave suavemente em água corrente.",
+    "prayers": [
+      {
+        "name": "Suave",
+        "prayer": "Com o frescor desta hortelã e a bênção da Virgem Maria, que a calma retorne a esta criança."
+      }
+    ],
+    "gesture": "Faça passes suaves sobre a cabeça, o peito e a testa da criança.",
+    "closure": "Coloque o ramo em um copo com água ao lado da cama e descarte pela manhã."
+  },
+  {
+    "category": "Saúde e Equilíbrio",
+    "title": "Banho de Paz e Equilíbrio",
+    "purpose": "Promover paz interior, clareza mental e conexão espiritual.",
+    "herbs": [
+      "Boldo"
+    ],
+    "preparation": "Macere 7 folhas frescas de boldo em 2 litros de água em temperatura ambiente, sem ferver.",
+    "prayers": [
+      {
+        "name": "Tradicional",
+        "prayer": "Meu pai Oxalá, peço vossa paz e vossa luz. Que este banho lave minha mente e meu espírito."
+      }
+    ],
+    "gesture": "Após o banho de higiene, despeje a mistura da cabeça aos pés.",
+    "closure": "Vista roupas claras e mantenha um estado de recolhimento."
+  },
+  {
+    "category": "Abertura de Caminhos e Prosperidade",
+    "title": "Banho para Abrir Caminhos",
+    "purpose": "Remover obstáculos energéticos e atrair prosperidade.",
+    "herbs": [
+      "Alecrim",
+      "Arruda",
+      "Cravo-da-índia"
+    ],
+    "preparation": "Ferva 2 litros de água com 31 cravos-da-índia por 7 minutos. Desligue o fogo e macere os galhos de alecrim e arruda.",
+    "prayers": [
+      {
+        "name": "Intencional",
+        "prayer": "Com a força do cravo que atrai, da arruda que limpa e do alecrim que eleva, eu abro meus caminhos."
+      }
+    ],
+    "gesture": "Após o banho de higiene, jogue a mistura do pescoço para baixo.",
+    "closure": "Durma com o banho no corpo. Faça preferencialmente em uma segunda-feira."
+  },
+  {
+    "category": "Abertura de Caminhos e Prosperidade",
+    "title": "Defumação para Prosperidade",
+    "purpose": "Atrair prosperidade, sucesso e reconhecimento.",
+    "herbs": [
+      "Pitanga",
+      "Louro"
+    ],
+    "preparation": "Coloque folhas secas de pitanga e louro sobre carvão em brasa.",
+    "prayers":[
+      {
+        "name": "Intencional",
+        "prayer": "Que a fumaça destas ervas limpe este lugar de toda energia de escassez e atraia prosperidade."
+      }],
+    "gesture": "Faça a defumação de dentro para fora do imóvel, terminando na porta de entrada.",
+    "closure": "Descarte as cinzas frias na natureza."
+  }
+]

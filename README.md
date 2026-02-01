@@ -1,50 +1,78 @@
-# Welcome to your Expo app 👋
+# [PT-BR | EN]
+# 🌿 Herbário | Herbal App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Um aplicativo mobile que une **conhecimento ancestral, espiritualidade e tecnologia**.  
 
-## Get started
+A mobile application that brings together **ancestral knowledge, spirituality, and technology**.
 
-1. Install dependencies
+---
 
-   ```bash
-   npm install
-   ```
+## ✨ Sobre o Projeto | About the Project
 
-2. Start the app
+**PT-BR**  
+O **Herbário** é um aplicativo dedicado ao registro de ervas, reunindo fichas técnicas, usos tradicionais e práticas espirituais associadas às plantas.  
+O projeto contempla conteúdos de diferentes tradições religiosas e culturais, como o **Catolicismo** e a **Umbanda**, sempre com respeito e contextualização.
 
-   ```bash
-   npx expo start
-   ```
+Este aplicativo foi desenvolvido como **projeto de portfólio**, com base em material adquirido legalmente do autor **Eduardo Parmegianni**, que serviu como fonte de estudo e referência para a organização das informações.  
+O conteúdo foi **adaptado e transformado** em formato digital, sem fins comerciais.
 
-In the output, you'll find options to open the app in a
+---
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+**EN**  
+**Herbário** is a mobile application focused on documenting herbs, including technical sheets, traditional uses, and spiritual practices associated with plants.  
+The project brings together content from different religious and cultural traditions, such as **Catholicism** and **Umbanda**, always treated with respect and proper context.
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+This application was developed as a **portfolio project**, based on material legally purchased from the author **Eduardo Parmegianni**, which was used as a study and reference source.  
+The content was **adapted and transformed** into a digital format for educational and portfolio purposes only.
 
-## Get a fresh project
+---
 
-When you're ready, run:
+## 📱 Funcionalidades | Features
+
+**PT-BR**
+- 📚 Catálogo de ervas
+- 📖 Fichas técnicas detalhadas
+- 🌱 Propriedades e usos tradicionais
+- ✝️ Orações da tradição católica
+- 🕯️ Benzimentos e fundamentos da Umbanda
+- 📲 Interface simples e intuitiva para consulta
+
+**EN**
+- 📚 Herb catalog
+- 📖 Detailed technical sheets
+- 🌱 Traditional properties and uses
+- ✝️ Catholic prayers
+- 🕯️ Umbanda blessings and spiritual practices
+- 📲 Clean and intuitive interface
+
+---
+
+## 🛠️ Tecnologias Utilizadas | Technologies
+
+- **React Native**
+- **Expo Go**
+- JavaScript / TypeScript
+
+---
+
+## 🚀 Como executar | How to Run
+
+### Pré-requisitos | Requirements
+- Node.js
+- Expo CLI
+- **Expo Go** app (Android or iOS)
 
 ```bash
-npm run reset-project
-```
+# Clone the repository
+git clone https://github.com/your-username/herbario.git
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+# Enter the project folder
+cd herbario
 
-## Learn more
+# Install dependencies
+npm install
+# or
+yarn install
 
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+# Start the project
+expo start

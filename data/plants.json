@@ -1,0 +1,401 @@
+[
+  {
+    "index": 0,
+    "name": "Arruda",
+    "subtitle": "A guardiã contra mau-olhado",
+    "scientific_name": "Ruta graveolens L.",
+    "content": [
+      {
+        "title": "Energia e Simbolismo",
+        "content": "A arruda é, sem dúvida, a planta mais reconhecida para a proteção contra energias negativas. Sua energia é de corte rápido e limpeza imediata. É considerada um verdadeiro “medidor energético”: a tradição popular afirma que, se um ramo de arruda murcha rapidamente ao ser usado em um benzimento, é sinal de que a pessoa estava de fato “carregada” com mau-olhado ou inveja. Desde a antiguidade, é empregada para purificar ambientes e proteger pessoas contra energias nocivas, espíritos malignos e quebranto. É a planta mais citada por benzedeiras em regiões como Santa Catarina e o Recôncavo Baiano."
+      },
+      {
+        "title": "Formas de uso no benzimento",
+        "content": "Seu uso principal é como ramo de benzer. A benzedeira segura o ramo e faz o sinal da cruz repetidamente sobre o corpo da pessoa, da cabeça aos pés, enquanto entoa as rezas. Também é usada em banhos de descarrego e em defumações, onde sua fumaça purifica o ambiente. A sintonia com guiné e alecrim é particularmente poderosa, formando o “trio de proteção” do benzimento brasileiro."
+      }
+    ],
+    "safety": [
+      {
+        "title": "",
+        "content": "É importante diferenciar o poder externo da arruda da sua alta toxicidade interna."
+      },
+      {
+        "title": "Não ingerir",
+        "titleColor": "#d22d2d",
+        "content": "A planta é altamente tóxica quando ingerida."
+      },
+      {
+        "title": "Risco na gestação",
+        "titleColor": "#d22d2d",
+        "content": "É uma planta com forte ação abortiva. Seu consumo estimula contrações uterinas que podem levar ao aborto, hemorragias e colocar a vida da gestante em risco. Estudos indicam ainda potencial embriotóxico e teratogênico (risco de malformações no feto)."
+      },
+      {
+        "title": "Manuseio",
+        "titleColor": "#e89c30",
+        "content": "O contato com a pele pode causar irritação e fotossensibilização (queimaduras quando a pele é exposta ao sol). Recomenda-se o manuseio com luvas ou lavar bem as mãos após manusear a planta."
+      }
+    ]
+  },
+  {
+    "index": 1,
+    "name": "Guiné",
+    "subtitle": "A antena e o escudo espiritual",
+    "scientific_name": "Petiveria alliacea L.",
+    "content": [
+      {
+        "title": "Energia e Simbolismo",
+        "content": "A guiné possui uma energia de defesa ativa, força espiritual e poder de combate. Enquanto a arruda “corta” o mal já instalado, a guiné atua como um escudo,  impedindo a aproximação de espíritos negativos e desfazendo “demandas” energéticas (ataques espirituais). Em Milho Verde, Minas Gerais, benzedeiras relatam a necessidade de pedir permissão à natureza antes de colher seus ramos, um gesto que denota profundo respeito"
+      },
+      {
+        "title": "Formas de uso no benzimento",
+        "content": "É utilizada em ramos de benzer, sozinha ou em conjunto com arruda e alecrim. A sabedoria das benzedeiras descreve como ela trabalha com a arruda: a guiné age como uma “antena” que atrai e concentra as energias negativas do ambiente ou da  pessoa, enquanto a arruda, com sua energia cortante, as neutraliza e destrói. Também é usada em banhos de proteção e defumações para limpar ambientes de influências espirituais malignas."
+      }
+    ],
+    "safety": [
+      {
+        "title": "Uso externo recomendado",
+        "titleColor": "#d22d2d",
+        "content": "O uso seguro é o externo."
+      },
+      {
+        "title": "Toxicidade",
+        "titleColor": "#d22d2d",
+        "content": "Povos indígenas da Amazônia a utilizavam na composição do curare, um veneno de flechas. Relatos antigos associam a ingestão prolongada ou em altas doses a efeitos neurológicos e abortivos. A orientação é de máxima cautela, restringindo seu uso a práticas ritualísticas externas."
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "name": "Alecrim",
+    "subtitle": "O Sol em erva, abridor de caminhos",
+    "scientific_name": "Rosmarinus officinalis L.",
+    "content": [
+      {
+        "title": "Energia e Simbolismo",
+        "content": "O alecrim carrega uma energia solar, vibrante e positiva. É a erva da alegria, vitalidade, clareza mental e coragem. Sua função primária é dissolver a negatividade e o desânimo, protegendo o campo energético e atraindo boas vibrações. É a principal erva para “abrir caminhos”, ou seja, remover obstáculos energéticos que impedem o progresso na vida, trazendo inspiração e movimento. A tradição também o associa fortemente à melhora da memória e da concentração."
+      },
+      {
+        "title": "Formas de uso no benzimento",
+        "content": "A defumação com ramos secos de alecrim é uma prática tradicional para benzer e purificar a casa, frequentemente acompanhada pela “Oração do Alecrim”, que pede à planta que mostre sua virtude divina para afastar a inveja e os maus espíritos. É também utilizado em ramos para benzer, especialmente em crianças com  quebranto” ou desânimo, e é um ingrediente indispensável em banhos energizantes, para abrir caminhos e atrair prosperidade."
+      }
+    ],
+    "safety": [
+      {
+        "title": "Uso externo seguro",
+        "titleColor": "#539c5c",
+        "content": "Geralmente seguro para uso em banhos e defumações."
+      },
+      {
+        "title": "Ingestão",
+        "titleColor": "#e89c30",
+        "content": "A ingestão em altas doses ou do óleo essencial pode ser tóxica, causando dores de barriga e apresentando risco de ser abortiva. O óleo essencial nunca deve ser aplicado puro sobre a pele."
+      }
+    ]
+  },
+  {
+    "index": 3,
+    "name": "Manjericão",
+    "subtitle": "O equilíbrio e a paz",
+    "scientific_name": "Ocimum basilicum L.",
+    "content": [
+      {
+        "title": "Energia e Simbolismo",
+        "content": "A energia do manjericão é de equilíbrio, harmonia, tranquilidade e paz. Ele atua como um harmonizador do campo energético, atraindo vibrações positivas e acalmando a mente e o espírito. Ele é reconhecido como uma planta de poder essencial para benzedeiras."
+      },
+      {
+        "title": "Formas de uso no benzimento",
+        "content": "É uma das ervas mais versáteis e seguras para o benzimento. Utiliza-se em ramos para benzer, especialmente para acalmar e equilibrar. Seus banhos são conhecidos por trazer paz e serenidade, e sua defumação ajuda a harmonizar ambientes."
+      }
+    ],
+    "safety": [
+      {
+        "title": "Muito seguro",
+        "titleColor": "#539c5c",
+        "content": "Considerado seguro para uso externo e também para uso culinário. Não apresenta contraindicações significativas."
+      }
+    ]
+  },
+  {
+    "index": 4,
+    "name": "Espada-de-São-Jorge",
+    "subtitle": "A lança protetora",
+    "scientific_name": "Sansevieria trifasciata Prain",
+    "content": [
+      {
+        "title": "Energia e Simbolismo",
+        "content": "Sua energia é de proteção intensa, corte preciso e defesa poderosa. O formato de lança da folha simboliza o poder de cortar e repelir energias negativas, inveja, mau-olhado e magias. Atua como um verdadeiro escudo espiritual, especialmente quando posicionada na entrada da casa."
+      },
+      {
+        "title": "Formas de uso no benzimento",
+        "content": "Seu principal uso é como planta guardiã de ambientes. O vaso é colocado na entrada da casa ou estabelecimento para filtrar as energias que entram. Suas folhas, cortadas em sete pedaços, são um ingrediente poderoso em banhos de descarrego."
+      }
+    ],
+    "safety": [
+      {
+        "title": "Tóxica se ingerida",
+        "titleColor": "#e53935",
+        "content": "As folhas são venenosas e não devem ser consumidas. Deve ser mantida fora do alcance de crianças e animais."
+      },
+      {
+        "title": "Manuseio seguro",
+        "titleColor": "#539c5c",
+        "content": "O simples contato com a planta não apresenta riscos."
+      }
+    ]
+  },
+  {
+    "index": 5,
+    "name": "Aroeira",
+    "subtitle": "A grande limpadora",
+    "scientific_name": "Schinus terebinthifolia Raddi",
+    "content": [
+      {
+        "title": "Energia e Simbolismo",
+        "content": "A aroeira possui uma das energias de limpeza mais profundas e potentes das ervas sagradas das benzedeiras. É a erva do descarrego pesado, da renovação e do encerramento de ciclos. Sua força é invocada para remover estagnações energéticas, romper com padrões negativos, finalizar relacionamentos tóxicos e limpar o campo áurico de miasmas e larvas astrais. Ela dissolve energias de inveja e mau-olhado, fortalece a aura e abre espaço para o novo."
+      },
+      {
+        "title": "Formas de uso no benzimento",
+        "content": "É a principal erva dos banhos de descarrego, preparados com a fervura de suas folhas ou cascas. Também é extremamente eficaz em defumações e em rituais de bate-folhas, nos quais ramos de aroeira são batidos sobre o corpo da pessoa para uma purificação energética."
+      }
+    ],
+    "safety": [
+      {
+        "title": "Uso externo",
+        "titleColor": "#539c5c",
+        "content": "O uso é estritamente externo."
+      },
+      {
+        "title": "Potencial alergênico",
+        "titleColor": "#e89c30",
+        "content": "Mesmo a aroeira-mansa pode causar reações alérgicas em pessoas sensíveis. Recomenda-se um teste de contato antes do uso."
+      }
+    ]
+  },
+  {
+    "index": 6,
+    "name": "Boldo",
+    "subtitle": "O banho de Oxalá",
+    "scientific_name": "Peumus boldus Molina",
+    "content": [
+      {
+        "title": "Energia e Simbolismo",
+        "content": "A energia do boldo é de paz profunda, limpeza espiritual sutil e conexão com as mais altas vibrações do sagrado. É uma erva que acalma a alma, dissipa angústias, tristezas e sensações de peso energético. É a erva por excelência de Oxalá, sendo seu banho um dos rituais mais importantes e respeitados, usado para purificar o corpo e a alma e preparar o indivíduo para trabalhos espirituais."
+      },
+      {
+        "title": "Formas de uso no benzimento",
+        "content": "Seu uso primordial é no banho de maceração. As folhas frescas são amassadas com as mãos em água em temperatura ambiente até que o sumo verde tinja a água. Também pode ser usado em defumações para purificar e pacificar ambientes."
+      }
+    ],
+    "safety": [
+      {
+        "title": "Uso externo seguro",
+        "titleColor": "#539c5c",
+        "content": "O uso em banhos e defumações é considerado muito seguro."
+      },
+      {
+        "title": "Ingestão",
+        "titleColor": "#e89c30",
+        "content": "Embora o chá seja popular para problemas digestivos, o foco aqui é o uso no benzimento."
+      }
+    ]
+  },
+  {
+    "index": 7,
+    "name": "Pitanga",
+    "subtitle": "A vitalidade da Terra",
+    "scientific_name": "Eugenia uniflora L.",
+    "content": [
+      {
+        "title": "Energia e Simbolismo",
+        "content": "A pitangueira carrega a energia da vitalidade, da prosperidade, da abundância e do movimento. Associada à força da terra brasileira, suas folhas são usadas para atrair a energia da fartura e para movimentar situações paradas. Sua força vital a torna uma escolha natural para benzimentos focados na prosperidade e no bem-estar material."
+      },
+      {
+        "title": "Formas de uso no benzimento",
+        "content": "Utilizada em banhos para atrair prosperidade e sorte, e em defumações para renovar e movimentar a energia de um ambiente comercial ou residencial. Seus ramos também podem ser usados em benzimentos para dar ânimo e vigor."
+      }
+    ],
+    "safety": [
+      {
+        "title": "Seguro",
+        "titleColor": "#539c5c",
+        "content": "Considerada segura para uso ritual externo."
+      }
+    ]
+  },
+  {
+    "index": 8,
+    "name": "Capim-limão",
+    "subtitle": "O calmante e purificador",
+    "scientific_name": "Cymbopogon citratus (DC.) Stapf",
+    "content": [
+      {
+        "title": "Energia e Simbolismo",
+        "content": "Sua energia é calmante, purificadora e restauradora do equilíbrio mental. O aroma cítrico tem o poder de limpar não apenas o ambiente, mas também a mente, aliviando o estresse, a ansiedade e a confusão mental. É uma erva usada para se defender da negatividade, ao mesmo tempo que traz inspiração e sensação de renovação."
+      },
+      {
+        "title": "Formas de uso no benzimento",
+        "content": "Muito eficaz em banhos de limpeza energética e calmantes. Sua defumação é uma das melhores práticas para acalmar a mente antes da meditação, afastar a ansiedade e purificar energeticamente um espaço."
+      }
+    ],
+    "safety": [
+      {
+        "title": "Atóxico",
+        "titleColor": "#539c5c",
+        "content": "Considerado seguro para uso externo."
+      }
+    ]
+  },
+  {
+    "index": 9,
+    "name": "Alfazema/Lavanda",
+    "subtitle": "A paz e a cura emocional",
+    "scientific_name": "Lavandula angustifolia Mill.",
+    "content": [
+      {
+        "title": "Energia e Simbolismo",
+        "content": "A alfazema possui uma energia de calma profunda, cura emocional, purificação sutil e elevação espiritual. É a erva do acolhimento e do bem-estar. Seu aroma alivia estresse, ansiedade, irritabilidade e insônia, promovendo tranquilidade e facilitando a conexão com o eu interior e o divino."
+      },
+      {
+        "title": "Formas de uso no benzimento",
+        "content": "Usada em banhos calmantes, em defumações para trazer paz ao ambiente e em borrifadores com água para limpeza energética sutil. Seu óleo essencial é um pilar da aromaterapia espiritual."
+      }
+    ],
+    "safety": [
+      {
+        "title": "Uso externo seguro",
+        "titleColor": "#539c5c",
+        "content": "Segura para uso em banhos, defumações e aromatizadores."
+      },
+      {
+        "title": "Tóxica para gatos",
+        "titleColor": "#e53935",
+        "content": "Gatos não podem engolir a lavanda. A ingestão ou contato com o óleo essencial pode ser perigoso."
+      }
+    ]
+  },
+  {
+    "index": 10,
+    "name": "Cânfora",
+    "subtitle": "A limpeza drástica",
+    "scientific_name": "Cinnamomum camphora (L.) J. Presl",
+    "content": [
+      {
+        "title": "Energia e Simbolismo",
+        "content": "A energia da cânfora é de purificação intensa, desinfecção espiritual e quebra de padrões negativos. É utilizada para limpezas energéticas profundas, ajudando a elevar a vibração energética e promover autoconhecimento e disciplina."
+      },
+      {
+        "title": "Formas de uso no benzimento",
+        "content": "A principal forma de uso é a defumação, queimando-se um pequeno pedaço sobre carvão em brasa. Também pode ser usada em saquinhos de tecido como amuleto de proteção."
+      }
+    ],
+    "safety": [
+      {
+        "title": "Não ingerir",
+        "titleColor": "#e53935",
+        "content": "Altamente tóxica se ingerida. Deve ser mantida fora do alcance de crianças e animais."
+      },
+      {
+        "title": "Óleo essencial",
+        "titleColor": "#e89c30",
+        "content": "Nunca deve ser aplicado puro sobre a pele."
+      }
+    ]
+  },
+  {
+    "index": 11,
+    "name": "Carqueja",
+    "subtitle": "A força e a firmeza espiritual",
+    "scientific_name": "Baccharis trimera (Less.) DC.",
+    "content": [
+      {
+        "title": "Energia e Simbolismo",
+        "content": "A carqueja possui uma energia de fortalecimento, firmeza espiritual e descarrego. É ideal após situações de grande desgaste emocional, ajudando a remover energias negativas acumuladas e restaurar a força física e espiritual."
+      },
+      {
+        "title": "Formas de uso no benzimento",
+        "content": "Muito utilizada em banhos de limpeza e descarrego para revitalizar o corpo e a mente. Também é empregada em defumações para promover proteção espiritual."
+      }
+    ],
+    "safety": [
+      {
+        "title": "Uso externo seguro",
+        "titleColor": "#539c5c",
+        "content": "Segura para uso em banhos e defumações."
+      },
+      {
+        "title": "Ingestão",
+        "titleColor": "#e89c30",
+        "content": "O consumo excessivo do chá pode levar à pressão baixa e hipoglicemia."
+      }
+    ]
+  },
+  {
+    "index": 12,
+    "name": "Hortelã",
+    "subtitle": "O renovador energético",
+    "scientific_name": "Mentha piperita L.",
+    "content": [
+      {
+        "title": "Energia e Simbolismo",
+        "content": "A hortelã carrega uma energia de renovação, frescor, vitalidade e clareza. Dissipa o cansaço e a paralização energética, sendo especialmente citada para acalmar e benzer crianças que sofreram susto ou quebranto."
+      },
+      {
+        "title": "Formas de uso no benzimento",
+        "content": "Utilizada em ramos para benzer crianças. Seus banhos renovam as energias após dias cansativos e também pode ser usada em chás ritualizados."
+      }
+    ],
+    "safety": [
+      {
+        "title": "Seguro",
+        "titleColor": "#539c5c",
+        "content": "Considerada segura para uso ritual externo e culinário."
+      }
+    ]
+  },
+  {
+    "index": 13,
+    "name": "Malva",
+    "subtitle": "A suavidade protetora",
+    "scientific_name": "Malva sylvestris L.",
+    "content": [
+      {
+        "title": "Energia e Simbolismo",
+        "content": "A energia da malva é de purificação suave, proteção acolhedora e harmonia emocional. Atua de forma gentil, eliminando energias negativas sem causar abalos, promovendo calma, equilíbrio emocional e proteção espiritual sutil."
+      },
+      {
+        "title": "Formas de uso no benzimento",
+        "content": "Ideal para banhos de harmonia e limpeza espiritual, especialmente para pessoas sensíveis ou crianças. Excelente para aromaterapia espiritual e meditação."
+      }
+    ],
+    "safety": [
+      {
+        "title": "Muito seguro",
+        "titleColor": "#539c5c",
+        "content": "Planta de uso consagrado e seguro, inclusive reconhecida oficialmente no Brasil."
+      }
+    ]
+  },
+  {
+    "index": 14,
+    "name": "Pata-de-vaca",
+    "subtitle": "A equilibradora",
+    "scientific_name": "Bauhinia forficata Link",
+    "content": [
+      {
+        "title": "Energia e Simbolismo",
+        "content": "Nos benzimentos, a pata-de-vaca é usada por sua energia de equilíbrio e regulação. Assim como regula o açúcar no corpo físico, no plano espiritual é usada para equilibrar desordens energéticas e trazer estabilidade."
+      },
+      {
+        "title": "Formas de uso no benzimento",
+        "content": "Utilizada em benzimentos na forma de ramos para benzer ou em chás e banhos."
+      }
+    ],
+    "safety": [
+      {
+        "title": "Restrições de uso",
+        "titleColor": "#e89c30",
+        "content": "O consumo do chá é contraindicado para gestantes, lactantes e crianças menores de 12 anos. Para uso ritual externo não há contraindicações conhecidas."
+      }
+    ]
+  }
+]
