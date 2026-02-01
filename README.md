@@ -13,7 +13,7 @@ A mobile application that brings together **ancestral knowledge, spirituality, a
 O **Herbário** é um aplicativo dedicado ao registro de ervas, reunindo fichas técnicas, usos tradicionais e práticas espirituais associadas às plantas.  
 O projeto contempla conteúdos de diferentes tradições religiosas e culturais, como o **Catolicismo** e a **Umbanda**, sempre com respeito e contextualização.
 
-Este aplicativo foi desenvolvido como **projeto de portfólio**, com base em material adquirido legalmente do autor **Eduardo Parmegianni**, que serviu como fonte de estudo e referência para a organização das informações.  
+Este aplicativo foi desenvolvido como **projeto de portfólio**, com base em material adquirido legalmente do autor **Eduardo Parmeggiani**, que serviu como fonte de estudo e referência para a organização das informações.  
 O conteúdo foi **adaptado e transformado** em formato digital, sem fins comerciais.
 
 ---
@@ -22,7 +22,7 @@ O conteúdo foi **adaptado e transformado** em formato digital, sem fins comerci
 **Herbário** is a mobile application focused on documenting herbs, including technical sheets, traditional uses, and spiritual practices associated with plants.  
 The project brings together content from different religious and cultural traditions, such as **Catholicism** and **Umbanda**, always treated with respect and proper context.
 
-This application was developed as a **portfolio project**, based on material legally purchased from the author **Eduardo Parmegianni**, which was used as a study and reference source.  
+This application was developed as a **portfolio project**, based on material legally purchased from the author **Eduardo Parmeggiani**, which was used as a study and reference source.  
 The content was **adapted and transformed** into a digital format for educational and portfolio purposes only.
 
 ---
@@ -51,7 +51,7 @@ The content was **adapted and transformed** into a digital format for educationa
 
 - **React Native**
 - **Expo Go**
-- JavaScript / TypeScript
+- **TypeScript**
 
 ---
 
